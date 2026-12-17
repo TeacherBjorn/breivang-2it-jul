@@ -3,4 +3,25 @@
    Plassen er 56 x 56 piksler. */
 
 .pynt-17 {
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 4px dotted #ffd875;
+  outline: 3px dotted #ffd875;
+  outline-offset: -15px;
+
+  background: radial-gradient(
+    #ffe49a,
+    #ff4545 25%,
+    #800d25 50%,
+    #e9b949 75%,
+    #a41632
+  );
+
+  animation: blink-17 2s infinite alternate;
 }
+
+@keyframes blink-17 {
+  from { box-shadow: 0 0 4px #ffd875; }
+  to   { box-shadow: 0 0 18px #ffd875; }
+}
+
